@@ -8,6 +8,7 @@ Reusable, empirically refined agent skills built for Claude Code, Codex, and Ant
 |---|---:|---|---|
 | [`ambition`](skills/ambition/SKILL.md) | `v2.0` | User-invoked (`/ambition`) | Pre-plan & consultation lens grounded in Rieseberg's *Depth / Altitude / Range*, Amdahl/break-even calibration, real tool execution, and 30-second scannable summaries. |
 | [`blind-council`](skills/blind-council/SKILL.md) | `v1.0` | Explicit trigger | Two-round blind multi-model design & dialectical cross-review protocol to eliminate anchoring bias and sycophancy. |
+| [`lens`](skills/lens/SKILL.md) | `v1.0` | Model-invoked (explicit & natural language) | External repo/product/article mechanism teardown (`K1–K4` zoom, surgical trace slicing, distinguishing-input comparison) and cross-project subsystem transfer. |
 
 ## Shared Building Blocks
 
@@ -37,7 +38,7 @@ pytest -q shared/learning/test_ogren.py
 
 ## Design Principles
 
-1. **User-invoked by default for heavy lenses:** High-leverage lenses like `ambition` use `disable-model-invocation: true` so they pay zero permanent context load and never interrupt routine execution.
+1. **Intentional invocation choice:** Heavy consultation lenses like `ambition` use `disable-model-invocation: true` (zero permanent context load); `lens` is intentionally model-invoked with a narrow object+intent trigger so any normal session can invoke it naturally without slash commands and other skills can reach it on demand.
 2. **Evidence before prose:** Own repo/decisions first, real tool execution even during consultation, independent external verifier (neither the model nor the user is the judge).
 3. **Merge before pruning:** Preserve idea lineage, synthesize complementary contributions, and avoid arbitrary count caps that cause premature cutting.
 4. **Calibrated ambition:** Derive technical ceilings (Amdahl) and break-even points; reserve verification/rollback buffer before choosing what fits today's horizon; *"impossible under this boundary"* is a valid, high-scoring result.

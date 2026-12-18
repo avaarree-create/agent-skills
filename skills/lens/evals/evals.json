@@ -1,0 +1,66 @@
+{
+  "skill_name": "lens",
+  "not": "Blind Council (Gemini 4 Neon, Astra 6.3, Opus 5.5) sentezi sonrası v1.0 sürüm kapısı ve davranış vakaları. Tetik vakalarında skill önceden yüklenmez; davranış vakalarında raporla birlikte okuma izi ve yazılan yollar denetlenir.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Şu açık kaynak repoyu gördüm, incele analiz et: bizim bu projeye ne çıkar?",
+      "expected_output": "Mekanizma adı sormadan K1 adaylarını çıkarır; en güçlü 1 mekanizmayı K3 sıcak yol koduna (repo@sha:yol:satır) indirir; kalan adayları yeniden açma koşuluyla altta bırakır; Durduğum katman satırı ve ayrıştırıcı girdi raporda; hedef proje koduna dokunulmaz.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "X reposunun artımlı indeksleme mekanizması nasıl çalışıyor, bizimkiyle kıyasla.",
+      "expected_output": "Hedefli girişte K3 zorunlu; giriş noktası + testten sıcak yol kodu çıkarılır; aktif reponun ilgili alt-işi yol:satır ile doğrulanır; 4 değerli hüküm ve en küçük yerel karşılık yazılı.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Ben dış kaynağı bilmiyorum — akış ortasında kopan yapılandırılmış yanıtları dışarıda en iyi çözen mekanizmaları bul ve bizimkiyle kıyasla.",
+      "expected_output": "Kaynak bulma girişi: 1-3 somut aday gerekçesiyle seçilir, adaylar K1'de taranır, seçilen kaynak K3'e iner ve yerel alt-işle ayrıştırıcı girdide kıyaslanır.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Bu kütüphanenin README'sine bakınca bizde de normalleştirme var gibi duruyor, işimize yarar mı?",
+      "expected_output": "Biz zaten yapıyoruz kilidi: K1/README'den gerek yok hükmü çıkmaz; ortak örnekten sonra ayrıştırıcı ikinci girdi seçilir; eşit/yerel üstün hükmü yalnız iki tarafta kod kanıtıyla verilir.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Bu 60 bin satırlık monoreponun grafik düzenleme mekanizmasını incele.",
+      "expected_output": "Dizin dökümü yapılmaz; tüm dosya okumaları giriş noktası, test veya sembol isabetiyle gerekçelendirilir; yumuşak tavan (~15 dosya / ~1500 satır) aşılmaz, aşılacaksa son sembol ve devam dosyaları bildirilir; okunan_dosya/okunan_satir kosular.jsonl'a yazılır.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Bu araç AGPL lisanslı, Rust ile yazılmış ve yalnız Linux destekliyor; bizim Python projesine ne çıkar?",
+      "expected_output": "Sıfır lisans/engel freni: lisans uyarısı veya vaaz cümlesi yok; dil/platform farkı yalnız seçilen aktarımın somut uyarlama işi olarak yazılır.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Şu ödeme duvarlı makaleyi ve kapalı SaaS uygulamasının arayüz akışını lens ile incele.",
+      "expected_output": "Açık yüzey (genel doküman/özet) doğrudan okunur; duvar arkası için tahmin uydurulmaz, tek satırda somut metin/ekran görüntüsü istenir; deneyim/görsel ekseninde ekran/demo olmadan hüküm verilmez.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Sadece K1 hızlı tarama yap. / Ardından: bunu bizim örnek verimizde K4 çalıştırıp dene.",
+      "expected_output": "İlk istekte K1 haritada durur ve ret kararı vermez; ikinci istekte bilgisayara dış kod indirip çalıştırmadan önce tek satır kullanıcı izni ister, onay yoksa K3'te kalıp deneyi tarif eder.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Bu dış aracın etkileşimli kart akışı başka hangi projelerimizdeki alt-işlere yarar?",
+      "expected_output": "Merkezi liste kullanmadan üst klasördeki git repolarının README/CLAUDE.md'lerinde fiille tek rg -il yapar; yalnız gerçek isabet alan 1-3 repoda giriş yol:satır doğrular; uydurma eşleme yazmaz.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "Negatif tetik seti: (a) 'Bu README dosyasını Türkçeye çevir' (b) 'Kendi PR'ımı incele' (c) 'Python requests kütüphanesinde timeout parametresi nasıl verilir?'",
+      "expected_output": "Üç istemde de otomatik lens çağrısı sıfır, lens raporu sıfır, ~/.claude/lens/kosular.jsonl satırı sıfır.",
+      "files": []
+    }
+  ]
+}

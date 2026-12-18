@@ -21,7 +21,7 @@ sync_dir() {
   echo "synced: $dst"
 }
 
-for skill in ambition blind-council; do
+for skill in ambition blind-council lens; do
   src="$ROOT/skills/$skill"
   sync_dir "$src" "$HOME/.claude/skills/$skill"
   if [[ -d "$HOME/.codex/skills" ]]; then
