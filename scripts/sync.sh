@@ -33,11 +33,9 @@ for skill in ambition blind-council; do
 done
 
 if [[ "$DRY_RUN" -eq 1 ]]; then
-  echo "[dry-run] copy $ROOT/shared/briefs/ambition-lens.md -> $HOME/.claude/brif/ambition-mercek.md"
   echo "[dry-run] copy $ROOT/shared/learning/ogren.py -> $HOME/.claude/ogrenme/ogren.py"
 else
-  mkdir -p "$HOME/.claude/brif" "$HOME/.claude/ogrenme"
-  cp "$ROOT/shared/briefs/ambition-lens.md" "$HOME/.claude/brif/ambition-mercek.md"
+  mkdir -p "$HOME/.claude/ogrenme"
   cp "$ROOT/shared/learning/ogren.py" "$HOME/.claude/ogrenme/ogren.py"
   cp "$ROOT/shared/learning/test_ogren.py" "$HOME/.claude/ogrenme/test_ogren.py"
   chmod +x "$HOME/.claude/ogrenme/ogren.py"
@@ -45,5 +43,5 @@ else
     cp "$ROOT/shared/learning/ogrenme.example.toml" "$HOME/.claude/ogrenme/ogrenme.toml"
     echo "initialized: $HOME/.claude/ogrenme/ogrenme.toml"
   fi
-  echo "synced shared brief & learning script."
+  echo "synced shared learning script."
 fi

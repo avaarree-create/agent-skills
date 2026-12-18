@@ -12,10 +12,10 @@
 - Aynı düzeltme iki kez tutmadıysa dur ve altındaki varsayımı sına.
 
 ## 3. Alt ajan brifi ve kabul denetimi
-Alt ajana iş verirken brife şunlar girer:
-- `~/.claude/brif/ambition-mercek.md` bloğu (alt ajan `/ambition` çağıramaz);
-- aletin çıktısı (dosya yolu ya da komut), sayılı hedef, bağımsız hakem komutu;
-- her kaynak için "ne alınır, ne alınmaz, neden" tablosu.
+Alt ajan `/ambition` çağıramaz; brife o göreve özel şunlar girer:
+- aletin çıktısı (dosya yolu ya da komut), sayılı hedef ve bağımsız hakem komutu;
+- her dış kaynak için "ne alınır, ne alınmaz, neden" tablosu (varsa);
+- kanıt ve hasım şartı: iddiayı gerçek veri/komutla sına, `dosya:satır` ver ve "bu nerede patlar / terk edilir?" sorusunu yanıtla.
 
 Dönüşte kabul denetimi yap: uygulayıcının ya da alt ajanın önerisi kullanıcıya iletilmeden önce aynı hasım ve çıta denetiminden geçer; maliyet gerekçesiyle standardı düşüren veya muafiyet öneren seçenek iletilmez.
 

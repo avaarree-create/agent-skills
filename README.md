@@ -11,7 +11,6 @@ Reusable, empirically refined agent skills built for Claude Code, Codex, and Ant
 
 ## Shared Building Blocks
 
-- [`shared/briefs/ambition-lens.md`](shared/briefs/ambition-lens.md) — 5-line lens block to paste into subagent / council briefs (since user-invoked skills are hidden from subagents).
 - [`shared/learning/`](shared/learning/) — Stdlib-only Python CLI (`ogren.py`) + tests (`test_ogren.py`) managing a deduplicated, tree-structured TOML concept inventory (`[dal.<id>]` / `[kavram.<id>]`) with file locking, atomic writes, Turkish `I/İ` normalization, and non-blocking similarity warnings.
 
 ## Version Archive

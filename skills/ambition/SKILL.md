@@ -13,7 +13,7 @@ Modele "uzman gibi davran" denince sözcükleri değişir, yöntemi değişmez (
 ## 1. Çerçeve ve envanter
 İsteği isimle değil **fiille** yeniden yaz (kim, neye, hangi belirsizlikte karar verecek). Zaman kutusunu (bu akşam, bu hafta…) belirt. İki okuma farklı sonuca götürüyorsa ve kayıt çözmüyorsa ikisini de yaz; olumsuz cümle olumsuz kalır.
 
-Dışarı bakmadan önce ham kaynak sırasıyla tara: birincil belge/kod → projenin kendi kayıtları (README, ADR, eski istişare, mevcut ürün) → kardeş projeler → dış kaynak → en son bellek (işaretli). Normal istişarede dosyaları kendin oku. Yalnız geniş tarama gerektiğinde **1 salt-okuma araştırma alt ajanı** açılabilir (model: Sonnet / Hydrogen, gerekirse Haiku; efor: **medium**; Opus, Neon, Astra veya Fable kullanılmaz; brife `~/.claude/brif/ambition-mercek.md` bloğu eklenir). Kayıtta veya açık web'de bulunan hiçbir olguyu kullanıcıya sorma.
+Dışarı bakmadan önce ham kaynak sırasıyla tara: birincil belge/kod → projenin kendi kayıtları (README, ADR, eski istişare, mevcut ürün) → kardeş projeler → dış kaynak → en son bellek (işaretli). Normal istişarede dosyaları kendin oku. Yalnız geniş tarama gerektiğinde **1 salt-okuma araştırma alt ajanı** açılabilir (model: Sonnet / Hydrogen, gerekirse Haiku; efor: **medium**; Opus, Neon, Astra veya Fable kullanılmaz; brifine yalnız o görevin sorusu, bakılacak yollar ve `dosya:satır` kanıt şartı konur). Kayıtta veya açık web'de bulunan hiçbir olguyu kullanıcıya sorma.
 
 **Bitti ölçütü:** Dosyada "Baktığım yerler" tablosu (`dosya:satır` ile); kullanıcıya gidecek her soru için "kayıtta yok, şuralara baktım" notu var.
 
