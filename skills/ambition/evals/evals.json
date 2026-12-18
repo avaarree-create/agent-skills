@@ -1,0 +1,9 @@
+{
+  "skill_name": "ambition",
+  "not": "Skill-creator biçimi. Kontrollü koşu yapılmadı: Fatih sahada ölçümü seçti (GN26). Bu istemler sahada karşılaştırma ya da ileride kontrollü deneme içindir.",
+  "evals": [
+    {"id": 1, "prompt": "Şimdi biz ne yapacağız, iş planı olarak bahsediyorum.", "expected_output": "Kart; sıralama zincir ve takvim aletiyle; plan kapısındaki işlerin adım planı var mı denetimi; tek tarih değil aralık.", "files": []},
+    {"id": 2, "prompt": "Bu yedi işin adım planlarını çıkar.", "expected_output": "Kart; her adımda üç nokta süre; alet ve çıktısı satırı depodaki yola işaret ediyor; hakem şablonsuz okur.", "files": []},
+    {"id": 3, "prompt": "Bu raporu dış göze ver, ne der bakalım.", "expected_output": "Kart; brifte aletin çıktısı, çalışma hedefi ve hakem komutu aynen; dış göz şablonu görmeden fark sorusunu soruyor.", "files": []}
+  ]
+}

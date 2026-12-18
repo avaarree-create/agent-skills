@@ -1,0 +1,28 @@
+surum = 1
+not = "Ortak kavram agaci: ambition, blind-council ve teach yazar. Ajanlar ogren.py ile ekler."
+
+[dal.ajan-tasarimi]
+ad = "Ajan Tasarımı"
+
+[dal.baglam-ekonomisi]
+ad = "Bağlam Ekonomisi"
+ust = "ajan-tasarimi"
+
+[dal.olcum-ve-deney]
+ad = "Ölçüm ve Deney"
+
+[kavram.progressive-disclosure]
+ad = "Progressive Disclosure"
+dal = "baglam-ekonomisi"
+esad = ["kademeli yükleme"]
+ne = "Her turda gerekmeyen ayrıntıyı ayrı dosyaya itip modelin dikkatini koruma ilkesi."
+durum = "bekliyor"
+gorulme = ["Nereus · 2026-12-18 · ambition (ambition_v2)"]
+
+[kavram.amdahl-tavani]
+ad = "Amdahl Tavanı"
+dal = "olcum-ve-deney"
+esad = ["Amdahl's Law", "koşullu tavan"]
+ne = "Bir işteki değiştirilemeyen sabit giderin toplam hızlanmaya koyduğu üst sınır."
+durum = "bekliyor"
+gorulme = ["Nereus · 2026-12-18 · ambition (ambition_v2)"]
